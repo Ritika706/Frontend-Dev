@@ -1,0 +1,6 @@
+5 Web Servers
+
+Explain what a web server is and give examples of commonly used servers.
+
+- Web Server: Software or hardware that stores, processes, and delivers web pages to clients via HTTP/HTTPS.
+- Examples: Apache, Nginx, Microsoft IIS.

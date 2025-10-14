@@ -1,0 +1,9 @@
+3 Browser Request
+
+Describe how a browser requests and displays a web page from a web server.
+
+1. The user enters a URL in the browser.
+2. Browser sends a request to the DNS server to find the server's IP address.
+3. Browser sends an HTTP/HTTPS request to the web server.
+4. Server processes the request and sends back HTML, CSS, JavaScript, and other resources.
+5. Browser renders the page, executes scripts, and displays the content.

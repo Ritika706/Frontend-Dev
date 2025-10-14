@@ -1,0 +1,11 @@
+9 Web Browsers
+
+Research and list five web browsers. Explain how rendering engines differ between them.
+
+- Browsers: Chrome, Firefox, Edge, Safari, Opera.
+- Rendering Engines:
+  - Chrome & Edge: Blink
+  - Firefox: Gecko
+  - Safari: WebKit
+  - Opera: Blink
+- Each engine interprets HTML, CSS, and JavaScript differently, affecting page rendering and performance.

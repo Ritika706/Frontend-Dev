@@ -1,0 +1,9 @@
+4 Development Tools
+
+Identify and list the tools required to set up a web development environment. Explain the purpose of each.
+
+- Code Editor (e.g., VS Code): Write and edit code efficiently.
+- Browser (e.g., Chrome, Firefox): Test and debug web pages.
+- Version Control (e.g., Git): Track changes and collaborate.
+- Package Managers (e.g., npm, yarn): Manage libraries and dependencies.
+- Command Line Interface (CLI): Run development commands and tools.

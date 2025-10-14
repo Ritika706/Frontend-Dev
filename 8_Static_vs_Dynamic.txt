@@ -1,0 +1,6 @@
+8 Static vs Dynamic
+
+Explain the difference between static and dynamic websites. Provide an example of each.
+
+- Static Website: Content does not change dynamically. Written in HTML/CSS. Example: Personal portfolio site.
+- Dynamic Website: Content can change based on user interaction or database information. Example: Online shopping site like Amazon.

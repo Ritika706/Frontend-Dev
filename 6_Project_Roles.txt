@@ -1,0 +1,7 @@
+6 Project Roles
+
+Define the roles of a frontend developer, backend developer, and database administrator in a project.
+
+- Frontend Developer: Builds the user interface and ensures a smooth user experience.
+- Backend Developer: Implements server-side logic, APIs, and integrates with databases.
+- Database Administrator (DBA): Designs, maintains, and optimizes databases to store and retrieve data efficiently.

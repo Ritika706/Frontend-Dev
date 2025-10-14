@@ -1,0 +1,7 @@
+1 Frontend vs Backend
+
+Explain the difference between frontend, backend, and full-stack development with suitable real-world examples.
+
+- Frontend Development: Focuses on the part of a website or app that users see and interact with. Uses HTML, CSS, and JavaScript. Example: the layout and buttons on Facebook.
+- Backend Development: Deals with server-side logic, databases, and application functionality. Example: Facebook's friend suggestion algorithm, data storage, and login verification.
+- Full-Stack Development: Combines both frontend and backend skills. Example: A developer who can build the user interface and also manage server logic and database operations.
