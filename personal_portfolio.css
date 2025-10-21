@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #2a2a72;
+  color: white;
+  padding: 1em 0; /* em used for scaling with text */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+header ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  margin-top: 15vh; /* Using vh for layout spacing */
+  flex: 1;
+  padding: 2rem;
+  text-align: center;
+}
+
+.intro img {
+  width: 150px;
+  border-radius: 50%;
+  margin: 1em;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 1em;
+  margin-top: auto;
+}
