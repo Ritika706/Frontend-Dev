@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing Section</title>
+
+    <style>
+      /* Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f4f4f4;
+        color: #333;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        padding: 40px 20px;
+      }
+
+      /* Pricing Section Container */
+      .pricing-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        animation: fadeIn 1.5s ease-in-out;
+      }
+
+      /* Individual Cards */
+      .pricing-card {
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        padding: 30px 20px;
+        width: 280px;
+        text-align: center;
+        transition: all 0.3s ease;
+        animation: fadeIn 1.5s ease-in-out;
+      }
+
+      /* Fade-in Animation */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* Hover Effect */
+      .pricing-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Highlighted Middle Card */
+      .featured {
+        background-color: #007bff;
+        color: #fff;
+        transform: scale(1.05);
+      }
+
+      .featured:hover {
+        transform: scale(1.05) translateY(-10px);
+      }
+
+      /* Card Content */
+      .pricing-card h3 {
+        margin-bottom: 10px;
+        font-size: 1.5em;
+      }
+
+      .pricing-card p.price {
+        font-size: 2em;
+        margin: 20px 0;
+        font-weight: bold;
+      }
+
+      .pricing-card ul {
+        list-style: none;
+        margin: 20px 0;
+      }
+
+      .pricing-card ul li {
+        margin: 8px 0;
+      }
+
+      .pricing-card button {
+        background-color: #007bff;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 1em;
+        transition: background 0.3s;
+      }
+
+      .pricing-card button:hover {
+        background-color: #0056b3;
+      }
+
+      /* Featured button contrast */
+      .featured button {
+        background-color: white;
+        color: #007bff;
+      }
+
+      .featured button:hover {
+        background-color: #e6e6e6;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 750px) {
+        .pricing-container {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .pricing-card {
+          width: 80%;
+          max-width: 350px;
+        }
+
+        .featured {
+          transform: scale(1);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="pricing-container">
+      <div class="pricing-card">
+        <h3>Basic</h3>
+        <p class="price">$9/mo</p>
+        <ul>
+          <li>✔ 10 Projects</li>
+          <li>✔ 5 GB Storage</li>
+          <li>✔ Email Support</li>
+        </ul>
+        <button>Choose Plan</button>
+      </div>
+
+      <div class="pricing-card featured">
+        <h3>Pro</h3>
+        <p class="price">$19/mo</p>
+        <ul>
+          <li>✔ 50 Projects</li>
+          <li>✔ 25 GB Storage</li>
+          <li>✔ Priority Support</li>
+        </ul>
+        <button>Choose Plan</button>
+      </div>
+
+      <div class="pricing-card">
+        <h3>Premium</h3>
+        <p class="price">$29/mo</p>
+        <ul>
+          <li>✔ Unlimited Projects</li>
+          <li>✔ 100 GB Storage</li>
+          <li>✔ 24/7 Support</li>
+        </ul>
+        <button>Choose Plan</button>
+      </div>
+    </section>
+  </body>
+</html>
