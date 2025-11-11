@@ -1,0 +1,104 @@
+/* responsive-image-filter-gallery.css */
+
+/* Basic reset */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  height: 100%;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial;
+  color: #111;
+  background: #fafafa;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 1.25rem;
+}
+.lead {
+  margin-top: 0.25rem;
+  color: #374151;
+}
+
+/* Grid: auto-fit with minmax as required */
+.gallery {
+  max-width: 1200px;
+  margin: 1rem auto;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* required */
+  gap: 1rem;
+  align-items: start;
+}
+
+/* Figure & image styling */
+figure.item {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.06);
+  display: flex;
+  flex-direction: column;
+}
+figure.item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: filter 0.45s ease, transform 0.35s ease;
+}
+
+/* Captions */
+figcaption {
+  padding: 0.65rem;
+  font-weight: 600;
+  text-align: center;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.02));
+}
+
+/* Different filters for each item */
+.item.blur img {
+  filter: blur(3px);
+}
+.item.grayscale img {
+  filter: grayscale(100%);
+}
+.item.sepia img {
+  filter: sepia(70%);
+}
+.item.brightness img {
+  filter: brightness(0.6);
+}
+.item.contrast img {
+  filter: contrast(0.6);
+}
+.item.hue img {
+  filter: hue-rotate(90deg) saturate(0.9);
+}
+
+/* On hover remove filter and slightly scale-up */
+.item:hover img,
+.item:focus-within img {
+  filter: none !important;
+  transform: scale(1.03);
+}
+
+/* Accessibility: focus outline */
+.item:focus-within {
+  outline: 3px solid rgba(59, 130, 246, 0.12);
+  outline-offset: 4px;
+}
+
+/* Responsive: stack to one column below 600px */
+@media (max-width: 600px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+  figure.item img {
+    height: 260px;
+  }
+}

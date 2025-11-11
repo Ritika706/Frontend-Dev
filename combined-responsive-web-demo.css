@@ -1,0 +1,118 @@
+/* combined-responsive-web-demo.css */
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #fff;
+  color: #111;
+}
+
+/* Top header using Flexbox */
+.top {
+  background: linear-gradient(90deg, #eef2ff, #fff7ed);
+  padding: 0.75rem 0;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.04);
+}
+.top .wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+}
+.brand {
+  font-weight: 700;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+.main-nav a {
+  text-decoration: none;
+  color: #0f172a;
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+}
+.main-nav a:hover {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+/* Main grid: 3 columns on large screens */
+.grid-layout {
+  max-width: 1100px;
+  margin: 1.25rem auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 320px;
+  gap: 1rem;
+  padding: 1rem;
+  align-items: start;
+}
+
+/* Gallery preview */
+.gallery-preview .thumbs {
+  display: flex;
+  gap: 0.5rem;
+}
+.gallery-preview img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 8px 22px rgba(2, 6, 23, 0.06);
+  transition: transform 0.25s ease;
+}
+.gallery-preview img:hover {
+  transform: scale(1.03);
+}
+
+/* Explanation & cheat */
+.explain,
+.cheat-preview {
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.04);
+}
+
+/* Fade-in animation on load */
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.grid-layout > * {
+  animation: fade 0.45s ease both;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: #6b7280;
+}
+
+/* Responsive: stack vertically under 700px */
+@media (max-width: 700px) {
+  .grid-layout {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+  }
+  .gallery-preview .thumbs {
+    flex-direction: row;
+    overflow: auto;
+  }
+}

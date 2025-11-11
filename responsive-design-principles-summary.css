@@ -1,0 +1,61 @@
+/* responsive-design-principles-summary.css */
+
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #fff;
+  color: #111;
+}
+header {
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Grid: three boxes */
+.principles {
+  max-width: 1100px;
+  margin: 1rem auto;
+  padding: 1rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+/* Principle card */
+.principle {
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.05);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+.principle h2 {
+  margin-top: 0;
+}
+.principle pre {
+  background: rgba(0, 0, 0, 0.03);
+  padding: 0.5rem;
+  border-radius: 6px;
+  overflow: auto;
+}
+
+/* Hover: background gradient & text color change */
+.principle:hover {
+  background: linear-gradient(135deg, #7c3aed, #06b6d4);
+  color: #fff;
+}
+.principle:hover pre {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Mobile: single column below 600px */
+@media (max-width: 600px) {
+  .principles {
+    grid-template-columns: 1fr;
+  }
+}

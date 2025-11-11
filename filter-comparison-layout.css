@@ -1,0 +1,69 @@
+/* filter-comparison-layout.css */
+
+/* Reset & layout */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  font-family: system-ui;
+  background: #fff;
+  color: #111;
+}
+header {
+  text-align: center;
+  padding: 1rem;
+}
+.comparison {
+  display: flex;
+  gap: 1rem;
+  max-width: 1100px;
+  margin: 1rem auto;
+  padding: 1rem;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+/* Side figure */
+.side {
+  flex: 1;
+  background: #f8fafc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 28px rgba(2, 6, 23, 0.06);
+  text-align: center;
+}
+.side img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+  transition: filter 0.4s ease;
+}
+
+/* Right side with filter applied */
+.filtered img {
+  filter: contrast(0.6) brightness(0.75);
+}
+
+/* On hover remove filter smoothly */
+.filtered:hover img {
+  filter: none;
+}
+
+/* Captions */
+.side figcaption {
+  padding: 0.6rem;
+  font-weight: 600;
+}
+
+/* Responsive: stack vertically under 700px */
+@media (max-width: 700px) {
+  .comparison {
+    flex-direction: column;
+  }
+  .side img {
+    height: 240px;
+  }
+}
