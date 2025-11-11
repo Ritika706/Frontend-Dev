@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+body {
+  font-family: system-ui, Segoe UI, Arial;
+  background: #f8fafc;
+  color: #0f172a;
+  padding: 2rem;
+}
+header {
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
+/* Arrange cards in a single row using Flexbox */
+.cards {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  align-items: stretch;
+}
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  width: 260px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Different box-shadow styles */
+.card-1 {
+  box-shadow: 0 4px 10px rgba(2, 6, 23, 0.06);
+}
+.card-2 {
+  box-shadow: 0 8px 20px rgba(2, 6, 23, 0.1);
+}
+.card-3 {
+  box-shadow: 0 16px 40px rgba(2, 6, 23, 0.15);
+}
+
+/* text-shadow for headings */
+.card h3 {
+  margin: 0 0 0.5rem;
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Hover: lift up using larger shadow */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 28px 60px rgba(2, 6, 23, 0.18);
+}
+
+@media (max-width: 800px) {
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}

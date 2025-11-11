@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  padding: 2rem;
+}
+.contact {
+  max-width: 400px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+label {
+  display: block;
+  margin-bottom: 1rem;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline-offset: 4px;
+}
+input:focus,
+textarea:focus {
+  outline: 3px solid #7c3aed;
+  border-color: #7c3aed;
+}
+button {
+  width: 100%;
+  padding: 0.75rem;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+}
