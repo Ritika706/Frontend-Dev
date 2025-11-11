@@ -1,0 +1,104 @@
+/* animations.css */
+/* Center everything */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui;
+}
+main {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+.anim-grid {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* MOVE: translate horizontally with infinite alternate */
+.box {
+  width: 110px;
+  height: 60px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fce7f3;
+}
+@keyframes slide {
+  0% {
+    transform: translateX(-10px);
+  }
+  100% {
+    transform: translateX(40px);
+  }
+}
+.box.move {
+  animation: slide 1.6s ease-in-out infinite alternate;
+  animation-delay: 0.1s;
+}
+
+/* BOUNCE: ball using transform and timing */
+.ball {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #60a5fa;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, 0.12);
+}
+@keyframes bounce {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-60px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+.ball.bounce {
+  animation: bounce 1s ease-in-out infinite;
+}
+
+/* COLOR-CHANGE: text that changes color */
+.text {
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+}
+@keyframes colorShift {
+  0% {
+    color: #111;
+  }
+  50% {
+    color: #ef4444;
+  }
+  100% {
+    color: #111;
+  }
+}
+.color-change {
+  animation: colorShift 2s ease-in-out infinite;
+  animation-direction: alternate;
+  animation-iteration-count: infinite;
+  animation-delay: 0.3s;
+}
+
+/* Accessible: reduce motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .box.move,
+  .ball.bounce,
+  .color-change {
+    animation: none;
+  }
+}

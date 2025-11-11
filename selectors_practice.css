@@ -1,0 +1,49 @@
+/* selectors_practice.css */
+/* ELEMENT selector: style all paragraphs */
+p {
+  color: #0f172a;
+  line-height: 1.6;
+}
+
+/* CLASS selector: .highlight */
+.highlight {
+  background: #fffbeb;
+  padding: 0.3rem;
+  border-left: 4px solid #f59e0b;
+}
+
+/* ID selector: #unique */
+#unique {
+  font-weight: 700;
+  color: #7c3aed;
+}
+
+/* ATTRIBUTE selector: link starting with https */
+a[href^="https"] {
+  color: #065f46;
+  font-weight: 600;
+}
+
+/* CHILD combinator: select direct children of .parent */
+.parent > p {
+  padding: 0.3rem;
+  background: #f1f5f9;
+  border-radius: 6px;
+}
+
+/* ADJACENT sibling: span immediately after a word inside a paragraph */
+p + p {
+  margin-top: 0.5rem;
+}
+
+/* GENERAL sibling: target span after previous paragraph sibling */
+p ~ span {
+  color: #6b7280;
+}
+
+/* DESCENDANT selector: any strong inside section */
+section strong {
+  font-weight: 800;
+}
+
+/* Comments explain each rule above */

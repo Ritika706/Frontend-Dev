@@ -1,0 +1,82 @@
+/* buttons.css */
+/* Flexbox alignment for buttons */
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  font-family: system-ui;
+}
+main {
+  padding: 1.5rem;
+}
+.btn-row {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Base button */
+.btn {
+  padding: 0.6rem 1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(2, 6, 23, 0.06);
+  transition: all 0.25s ease;
+}
+
+/* Primary */
+.btn.primary {
+  background: #2563eb;
+  color: #fff;
+}
+.btn.primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 40px rgba(37, 99, 235, 0.18);
+}
+.btn.primary:active {
+  transform: translateY(1px);
+}
+
+/* Secondary */
+.btn.secondary {
+  background: #10b981;
+  color: #fff;
+}
+.btn.secondary:hover {
+  transform: translateY(-3px);
+  filter: brightness(0.95);
+}
+
+/* Outline */
+.btn.outline {
+  background: transparent;
+  border: 2px solid #111;
+  color: #111;
+}
+.btn.outline:hover {
+  background: #111;
+  color: #fff;
+}
+
+/* Disabled state */
+.btn.disabled {
+  background: #e6e6e6;
+  color: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.btn.disabled:focus {
+  outline: none;
+}
+
+/* Focus demonstration */
+.btn:focus {
+  outline: 3px solid rgba(124, 58, 237, 0.14);
+  outline-offset: 4px;
+}

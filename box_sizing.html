@@ -1,0 +1,34 @@
+<!-- box_sizing.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Box-Sizing Comparison</title>
+    <link rel="stylesheet" href="box_sizing.css" />
+  </head>
+  <body>
+    <header><h1>Box-Sizing: content-box vs border-box</h1></header>
+    <main>
+      <section class="compare">
+        <div class="panel default">
+          <h2>Default (content-box)</h2>
+          <div class="box">Padding + border add to size</div>
+        </div>
+        <div class="panel borderbox">
+          <h2>border-box</h2>
+          <div class="box">Total width includes padding & border</div>
+        </div>
+      </section>
+
+      <section class="notes">
+        <p>
+          Both boxes are given the same width and padding to show differences.
+          In <code>content-box</code>, width applies to content only; border and
+          padding expand total size.
+        </p>
+      </section>
+    </main>
+    <footer>Exercise 8 — Box-Sizing</footer>
+  </body>
+</html>

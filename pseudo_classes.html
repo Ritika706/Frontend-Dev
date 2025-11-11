@@ -1,0 +1,43 @@
+<!-- pseudo_classes.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pseudo-Classes Demo</title>
+  <link rel="stylesheet" href="pseudo_classes.css">
+</head>
+<body>
+  <header><h1>Pseudo-Classes Examples</h1></header>
+  <main>
+    <section class="examples">
+      <article class="example">
+        <h2>&:hover</h2>
+        <p>Hover a link to change background color:</p>
+        <a class="link" href="#">Hover me</a>
+      </article>
+
+      <article class="example">
+        <h2>&:focus</h2>
+        <p>Focus an input to see outline:</p>
+        <input class="inp" type="text" placeholder="Focus me">
+      </article>
+
+      <article class="example">
+        <h2>&:active</h2>
+        <p>Press the button (active state):</p>
+        <button class="btn">Press me</button>
+      </article>
+
+      <article class="example">
+        <h2>:nth-child()</h2>
+        <p>Striped list using nth-child:</p>
+        <ul class="striped">
+          <li>One</li><li>Two</li><li>Three</li><li>Four</li><li>Five</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+  <footer>Exercise 1 — Pseudo-Classes</footer>
+</body>
+</html>

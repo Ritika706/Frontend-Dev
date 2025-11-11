@@ -1,0 +1,34 @@
+<!-- selectors_practice.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Selectors Practice</title>
+    <link rel="stylesheet" href="selectors_practice.css" />
+  </head>
+  <body>
+    <header><h1>CSS Selectors Practice</h1></header>
+    <main>
+      <section>
+        <h2 id="types">Element, Class, ID</h2>
+        <p>This is a paragraph (element selector).</p>
+        <p class="highlight">This paragraph has a class.</p>
+        <p id="unique">This paragraph has an ID.</p>
+
+        <h2>Attribute & Combinators</h2>
+        <a href="https://example.com">https link</a>
+        <a href="/about">internal</a>
+
+        <div class="parent">
+          <p>Child paragraph (parent &gt; child selector)</p>
+          <p class="sibling">second child</p>
+        </div>
+
+        <p>Adjacent <span>inline</span> sibling + example</p>
+        <p>General sibling ~ example <span>sibling span</span></p>
+      </section>
+    </main>
+    <footer>Exercise 4 — Selectors</footer>
+  </body>
+</html>
