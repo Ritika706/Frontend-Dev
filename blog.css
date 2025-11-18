@@ -1,0 +1,12 @@
+:root {
+  --bs-primary: #2a9d8f; /* custom teal */
+  --bs-font-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+body {
+  font-family: var(--bs-font-sans-serif);
+}
+/* Apply theme to cards and headings */
+.themed-card .card-title {
+  color: var(--bs-primary);
+}
