@@ -1,0 +1,64 @@
+/* Center form vertically and horizontally */
+body,
+html {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #eee;
+  font-family: Arial, sans-serif;
+}
+
+/* Form styling */
+.contact-form {
+  background-color: white;
+  padding: 2em;
+  border-radius: 10px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label and input spacing */
+.contact-form label {
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.75em;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  box-shadow: inset 1px 1px 3px rgba(0, 0, 0, 0.05);
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+/* Change border color on focus */
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Submit button style */
+.contact-form button {
+  margin-top: 1.5em;
+  padding: 0.75em;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.contact-form button:hover {
+  background-color: #0056b3;
+}

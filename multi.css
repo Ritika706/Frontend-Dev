@@ -1,0 +1,35 @@
+header,
+nav,
+footer {
+  text-align: center;
+  padding: 1em;
+}
+nav a {
+  margin: 0 1em;
+  color: #000;
+  text-decoration: none;
+}
+
+.intro {
+  background: linear-gradient(to right, #f9a03f, #f08080);
+  padding: 50px;
+  color: white;
+}
+
+.culture {
+  background: url("culture.jpg") no-repeat center/cover;
+  background-attachment: fixed; /* Parallax-like */
+  padding: 60px;
+  color: white;
+}
+
+.attractions {
+  background: radial-gradient(circle, #ffb6c1, #ff69b4);
+  padding: 50px;
+  background-attachment: fixed;
+}
+
+footer {
+  background: #222;
+  color: white;
+}
